@@ -1,6 +1,6 @@
 <div align="center">
 
-# Ladies and gentlemen    Batu Teköz
+# Ladies and Gentlemen    Batu Teköz
 
 **C++ & Rust Systems Developer**
 
