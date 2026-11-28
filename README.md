@@ -1,6 +1,6 @@
 <div align="center">
 
-# Ladies and gentlemen, I'm Batu Teköz
+# Ladies and gentlemen    Batu Teköz
 
 **C++ & Rust Systems Developer**
 
