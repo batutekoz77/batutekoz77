@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Batu Teköz
+# 👋 Hi, I'm Batu Teköz. Try me :)
 
 **C++ & Rust Systems Developer**
 
