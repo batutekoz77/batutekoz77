@@ -93,7 +93,7 @@ A **lightweight Assetto Corsa launcher and content manager**, focused on driftin
 <td width="50%" valign="top">
 
 #### 🤖 [GrowtopiaBot](https://github.com/batutekoz77/GrowtopiaBot)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Lua](https://img.shields.io/badge/Lua_5.4-2C2D72?style=flat-square&logo=lua&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![ENet](https://img.shields.io/badge/ENet-blue?style=flat-square) ![Lua](https://img.shields.io/badge/Lua_5.4-2C2D72?style=flat-square&logo=lua&logoColor=white)
 
 A fast, lightweight **multi-bot manager**: run as many bots as you want from one modern panel, no game client needed.
 
@@ -105,7 +105,7 @@ A fast, lightweight **multi-bot manager**: run as many bots as you want from one
 <td width="50%" valign="top">
 
 #### 🌐 [GrowtopiaProxy](https://github.com/batutekoz77/GrowtopiaProxy)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![ENet](https://img.shields.io/badge/ENet-blue?style=flat-square)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![ENet](https://img.shields.io/badge/ENet-blue?style=flat-square) ![Lua](https://img.shields.io/badge/Lua_5.4-2C2D72?style=flat-square&logo=lua&logoColor=white)
 
 A low-level ENet proxy for **real-time packet inspection and modification** between client and server.
 
